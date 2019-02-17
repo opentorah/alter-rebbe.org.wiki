@@ -1,1 +1,1 @@
-Welcome to the site wiki!
+Welcome to the alter-rebbe.github.io wiki!
