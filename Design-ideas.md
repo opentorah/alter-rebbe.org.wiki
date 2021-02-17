@@ -3,6 +3,9 @@ Since they are not actionable, and won't be until we actually do
 design the user interface (as opposed to just let it happen),
 I am gathering them here.
 
+## Translations ##
+- [ ] accommodate translations from old Russian to the modern one; 
+
 ## Facsimiles ##
 - [ ] keep image proportions;
 - [ ] add magnification link that shows just the facsimile;
